@@ -29,10 +29,6 @@ Download **NSIS Installer Builder**:
 
 NSIS Installer Builder is an Ian Software project designed to make creating Windows installers easier.
 
-**Developer:** Ian Software  
-**Project:** NSIS Installer Builder  
-**Platform:** Windows / Web
-
 ---
 
 © 2026 Ian Software. All rights reserved.

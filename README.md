@@ -1,6 +1,6 @@
 # NSIS Installer Builder
 
-**NSIS Installer Builder** is a website for creating and building Windows installers using NSIS (Nullsoft Scriptable Install System).
+**NSIS Installer Builder** is a program for creating and building Windows installers using NSIS (Nullsoft Scriptable Install System).
 
 ## Features
 
